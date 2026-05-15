@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pac-Man</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cabinet">
+    <header class="marquee">
+      <h1>Pac-Man</h1>
+      <p class="hint">Arrow keys to move · Big dots scare ghosts · Shift = slightly faster</p>
+    </header>
+    <canvas id="game" aria-label="Pac-Man game canvas"></canvas>
+    <div class="hud">
+      <span id="score">Score: 0</span>
+      <span id="lives">Lives: 3</span>
+      <span id="message"></span>
+    </div>
+    <button type="button" id="restart" hidden>Play again</button>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
